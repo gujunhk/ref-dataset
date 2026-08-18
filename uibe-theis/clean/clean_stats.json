@@ -1,0 +1,394 @@
+{
+  "kdConv": {
+    "count": 4500,
+    "task_type": {
+      "sft": 4500
+    },
+    "lang": {
+      "zh": 4500
+    },
+    "roles": {
+      "user": 42831,
+      "assistant": 42765
+    },
+    "turns": {
+      "total": 85596,
+      "mean": 19.02,
+      "distribution": {
+        "6-10": 221,
+        "11+": 4279
+      }
+    },
+    "features": {
+      "with_knowledge": 4500
+    },
+    "content_chars": {
+      "total": 1783948,
+      "mean_per_turn": 20.8
+    }
+  },
+  "Deep Utterance (e-Shop)": {
+    "count": 1308,
+    "task_type": {
+      "retrieval": 1308
+    },
+    "lang": {
+      "zh": 1308
+    },
+    "roles": {
+      "user": 4960,
+      "assistant": 3652
+    },
+    "turns": {
+      "total": 8612,
+      "mean": 6.58,
+      "distribution": {
+        "1": 94,
+        "3-5": 758,
+        "6-10": 180,
+        "11+": 276
+      }
+    },
+    "features": {
+      "with_candidates": 1308
+    },
+    "content_chars": {
+      "total": 100264,
+      "mean_per_turn": 11.6
+    }
+  },
+  "Alpaca Instruction Tuning": {
+    "count": 51151,
+    "task_type": {
+      "sft": 51151
+    },
+    "lang": {
+      "zh": 51151
+    },
+    "roles": {
+      "user": 51151,
+      "assistant": 51151
+    },
+    "turns": {
+      "total": 102302,
+      "mean": 2.0,
+      "distribution": {
+        "2": 51151
+      }
+    },
+    "features": {},
+    "content_chars": {
+      "total": 5835244,
+      "mean_per_turn": 57.0
+    }
+  },
+  "BAAI_Infinity-Instruct": {
+    "count": 14512410,
+    "task_type": {
+      "sft": 14512410
+    },
+    "lang": {
+      "en": 12598872,
+      "zh-cn": 1597164,
+      "zh": 306149,
+      "es": 1453,
+      "fr": 1415,
+      "ko": 1308,
+      "pt": 999,
+      "it": 797,
+      "de": 544,
+      "ru": 500,
+      "ca": 286,
+      "vi": 239,
+      "no": 197,
+      "id": 181,
+      "ro": 152,
+      "nl": 150,
+      "et": 146,
+      "unknown": 146,
+      "sw": 139,
+      "tl": 135,
+      "ar": 134,
+      "so": 119,
+      "zh-tw": 105,
+      "af": 103,
+      "pl": 95,
+      "sv": 88,
+      "ja": 77,
+      "da": 74,
+      "tr": 66,
+      "cy": 64,
+      "hr": 49,
+      "hi": 43,
+      "fa": 39,
+      "uk": 39,
+      "cs": 36,
+      "fi": 30,
+      "hu": 29,
+      "sk": 26,
+      "sl": 25,
+      "bn": 23,
+      "bg": 22,
+      "he": 22,
+      "ml": 19,
+      "kn": 15,
+      "el": 15,
+      "sq": 14,
+      "mk": 14,
+      "lt": 9,
+      "ur": 9,
+      "mr": 9,
+      "ne": 8,
+      "lv": 5,
+      "pa": 4,
+      "th": 4,
+      "te": 3,
+      "ta": 2
+    },
+    "roles": {
+      "user": 18521907,
+      "assistant": 18519433,
+      "system": 383697
+    },
+    "turns": {
+      "total": 37425037,
+      "mean": 2.58,
+      "distribution": {
+        "1": 2757,
+        "2": 12846231,
+        "3-5": 699144,
+        "6-10": 758747,
+        "11+": 205531
+      }
+    },
+    "features": {},
+    "content_chars": {
+      "total": 25564697615,
+      "mean_per_turn": 683.1
+    }
+  },
+  "BELLE": {
+    "count": 8515941,
+    "task_type": {
+      "sft": 8515941
+    },
+    "lang": {
+      "zh": 8515941
+    },
+    "roles": {
+      "user": 11520501,
+      "assistant": 11519754
+    },
+    "turns": {
+      "total": 23040255,
+      "mean": 2.71,
+      "distribution": {
+        "2": 6769478,
+        "3-5": 1034073,
+        "6-10": 666936,
+        "11+": 45454
+      }
+    },
+    "features": {},
+    "content_chars": {
+      "total": 3200563693,
+      "mean_per_turn": 138.9
+    }
+  },
+  "FNLP_moss": {
+    "count": 2587364,
+    "task_type": {
+      "sft": 2587364
+    },
+    "lang": {
+      "zh": 2016862,
+      "en": 570502
+    },
+    "roles": {
+      "assistant": 11435528,
+      "user": 10620521,
+      "tool": 778475
+    },
+    "turns": {
+      "total": 22834524,
+      "mean": 8.83,
+      "distribution": {
+        "2": 156005,
+        "3-5": 445920,
+        "6-10": 1228353,
+        "11+": 757086
+      }
+    },
+    "features": {
+      "with_system": 2587364,
+      "with_thought": 351685,
+      "with_tool_calls": 341150
+    },
+    "content_chars": {
+      "total": 7732535328,
+      "mean_per_turn": 338.6
+    }
+  },
+  "Profile Consistency dataset for Dialog": {
+    "count": 11000,
+    "task_type": {
+      "classification": 11000
+    },
+    "lang": {
+      "zh": 11000
+    },
+    "roles": {
+      "assistant": 11000
+    },
+    "turns": {
+      "total": 11000,
+      "mean": 1.0,
+      "distribution": {
+        "1": 11000
+      }
+    },
+    "features": {
+      "with_grounding": 11000,
+      "with_persona": 11000
+    },
+    "content_chars": {
+      "total": 180772,
+      "mean_per_turn": 16.4
+    }
+  },
+  "RedGPT": {
+    "count": 50000,
+    "task_type": {
+      "sft": 50000
+    },
+    "lang": {
+      "zh": 50000
+    },
+    "roles": {
+      "assistant": 219715,
+      "user": 219711
+    },
+    "turns": {
+      "total": 439426,
+      "mean": 8.79,
+      "distribution": {
+        "2": 1728,
+        "3-5": 726,
+        "6-10": 42703,
+        "11+": 4843
+      }
+    },
+    "features": {
+      "with_grounding": 50000,
+      "with_references": 50000
+    },
+    "content_chars": {
+      "total": 36597716,
+      "mean_per_turn": 83.3
+    }
+  },
+  "Thu-CoAI": {
+    "count": 1400,
+    "task_type": {
+      "sft": 1400
+    },
+    "lang": {
+      "zh": 1400
+    },
+    "roles": {
+      "user": 2955,
+      "assistant": 2149
+    },
+    "turns": {
+      "total": 5104,
+      "mean": 3.65,
+      "distribution": {
+        "2": 200,
+        "3-5": 1068,
+        "6-10": 124,
+        "11+": 8
+      }
+    },
+    "features": {},
+    "content_chars": {
+      "total": 65668,
+      "mean_per_turn": 12.9
+    }
+  },
+  "Toyhom": {
+    "count": 792092,
+    "task_type": {
+      "qa": 792092
+    },
+    "lang": {
+      "zh": 792092
+    },
+    "roles": {
+      "user": 792092,
+      "assistant": 792092
+    },
+    "turns": {
+      "total": 1584184,
+      "mean": 2.0,
+      "distribution": {
+        "2": 792092
+      }
+    },
+    "features": {},
+    "content_chars": {
+      "total": 173333682,
+      "mean_per_turn": 109.4
+    }
+  },
+  "pCLUE": {
+    "count": 1430261,
+    "task_type": {
+      "classification": 1087238,
+      "qa": 343023
+    },
+    "lang": {
+      "zh": 1430261
+    },
+    "roles": {
+      "user": 1430261,
+      "assistant": 1430261
+    },
+    "turns": {
+      "total": 2860522,
+      "mean": 2.0,
+      "distribution": {
+        "2": 1430261
+      }
+    },
+    "features": {},
+    "content_chars": {
+      "total": 250016032,
+      "mean_per_turn": 87.4
+    }
+  },
+  "BrightMart (Xu Liang)": {
+    "count": 5715057,
+    "task_type": {
+      "qa": 5715057
+    },
+    "lang": {
+      "zh": 5715057
+    },
+    "roles": {
+      "user": 5715057,
+      "assistant": 5715057
+    },
+    "turns": {
+      "total": 11430114,
+      "mean": 2.0,
+      "distribution": {
+        "2": 5715057
+      }
+    },
+    "features": {},
+    "content_chars": {
+      "total": 1718235716,
+      "mean_per_turn": 150.3
+    }
+  }
+}
